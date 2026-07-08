@@ -1,0 +1,6 @@
+mpremote==1.28.0
+packaging==26.2
+platformdirs==4.10.0
+pyserial==3.5
+setuptools==82.0.1
+wheel==0.47.0
